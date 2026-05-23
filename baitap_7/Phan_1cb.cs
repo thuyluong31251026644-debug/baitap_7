@@ -7,6 +7,9 @@ internal class Phan_1cb
         Bai2();
         Bai3();
         Bai4();
+        Bai5();
+        Bai6();
+        Bai7();
     }
     //Bài 1: Nhập và xuất mảng 1 chiều
     static void Bai1()
@@ -77,7 +80,7 @@ internal class Phan_1cb
     //Bài 4: Đếm số chẵn và số lẻ trong mảng 1 chiều
     static void Bai4()
     {
-                int n = int.Parse(Console.ReadLine());
+        int n = int.Parse(Console.ReadLine());
         int[] a = new int[n];
         Console.Write("Nhap mang bai 4: ");
         string[] input = Console.ReadLine().Split(' ');
@@ -145,5 +148,36 @@ internal class Phan_1cb
         {
             Console.Write(a[i] + " ");
         }
+    }
+    //Bài 7: Kiểm tra mảng đối xứng
+    static void Bai7()
+    {
+        int n = int.Parse(Console.ReadLine());
+        int[] a = new int[n];
+        Console.Write("Nhap mang bai 7: ");
+        string[] input =Console.ReadLine().Split(" ");
+        for (int i = 0;i<n; i++)
+        {
+            a[i]= int.Parse(input[i]);
+        }
+        bool check = true;
+        for (int i = 0; i < n/ 2; i++) 
+        { 
+            if (a[i] != a[n-1-i])
+            {
+                check = false;
+                break;
+
+            }    
+        } 
+        if (check)
+        {
+            Console.WriteLine("YES");
+        }
+        else
+        {
+            Console.WriteLine("NO");
+        }
+
     }
 }
